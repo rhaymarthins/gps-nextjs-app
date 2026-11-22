@@ -1,0 +1,21 @@
+.container { max-width: 640px; margin: 0 auto; padding: 24px 16px 40px; display: flex; flex-direction: column; gap: 20px; }
+.cabecalho { text-align: center; display: flex; flex-direction: column; gap: 8px; }
+.tagDisciplina { align-self: center; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #93c5fd; background: #1e3a8a; padding: 4px 10px; border-radius: 999px; }
+.titulo { font-size: 28px; color: #f8fafc; }
+.subtitulo { font-size: 14px; color: #94a3b8; }
+.btnBuscar { padding: 16px; font-size: 18px; font-weight: 600; color: #fff; background: #2563eb; border: none; border-radius: 12px; cursor: pointer; }
+.btnBuscar:disabled { background: #475569; cursor: wait; }
+.erro { padding: 14px; border-radius: 10px; background: #450a0a; border: 1px solid #b91c1c; color: #fecaca; font-size: 14px; }
+.cartao { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+.cartaoTopo { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.cartaoTitulo { font-weight: 600; color: #f8fafc; }
+.badgePrecisao { font-size: 13px; color: #bbf7d0; background: #14532d; padding: 4px 10px; border-radius: 999px; }
+.gridCoordenadas { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.itemDado { background: #0f172a; border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
+.labelDado { font-size: 12px; text-transform: uppercase; color: #94a3b8; }
+.valorDado { font-size: 18px; font-family: ui-monospace, Consolas, monospace; color: #f8fafc; }
+.contador { font-size: 14px; color: #93c5fd; text-align: center; }
+.mapaContainer { border: 1px solid #334155; border-radius: 14px; overflow: hidden; background: #1e293b; }
+.mapaCabecalho { display: flex; justify-content: space-between; padding: 10px 14px; font-size: 13px; color: #cbd5e1; }
+.mapaIframe { display: block; width: 100%; height: 360px; border: 0; }
+.rodape { text-align: center; font-size: 12px; color: #64748b; }
